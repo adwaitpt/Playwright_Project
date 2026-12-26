@@ -10,7 +10,7 @@ test('Select tag', async ({page})=>{
 
     await page.waitForTimeout(6000);
 
-    await page.waitForTimeout(1000);
+    await page.waitForTimeout(2000);
 
 
 
