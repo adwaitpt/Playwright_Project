@@ -12,6 +12,6 @@ test('Select tag', async ({page})=>{
 
     await page.waitForTimeout(2000);
 
-    console.log("Changes made by Tester 1");
+    console.log("Changes made by Tester 2");
 
 })
